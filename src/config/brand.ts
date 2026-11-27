@@ -22,7 +22,7 @@ const SLUG = "vethra";
 const TICKER = "VETHRA";
 const DOMAIN = "vethra.xyz";
 /** X account of the project (the owner's handle, exactly as written in the order). */
-const X_HANDLE = "vethra";
+const X_HANDLE = "vethraxyz";
 
 export const BRAND = {
   name: NAME,
@@ -42,8 +42,8 @@ export const BRAND = {
   description: `${NAME} turns a request typed in plain words ("send 25 USDG to 0x…") into a transfer draft, runs it against the newest Robinhood Chain block, and shows one check card before your wallet opens: network, token and its identity, amount, recipient, estimated fee, measured balance changes and every warning the checks found. The signature always happens in your own wallet. The parser is deterministic code, not a language model.`,
   x: `https://x.com/${X_HANDLE}`,
   xHandle: `@${X_HANDLE}`,
-  // Public source repository: not created yet, so the link stays hidden.
-  github: "https://github.com/",
+  // Public source repository.
+  github: "https://github.com/vethra-xyz/vethra",
   ca: CA,
 } as const;
 

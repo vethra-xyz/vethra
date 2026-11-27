@@ -14,6 +14,13 @@ export default function TokenPage() {
       <PageHead kicker="Token" title={`${BRAND.symbol}, the community token.`} lead={`Token name ${BRAND.tokenName}, ticker ${BRAND.symbol}, on ${CHAIN.name} (gas ETH). Launchpad: TBA.`} />
       <div className="wrap grid max-w-[900px] gap-6 pb-28">
         <div className="panel grid gap-4">
+          <div className="flex items-center gap-4">
+            <img src="/brand/mark-tile.webp?v=cfbfeaee" alt={`${BRAND.symbol} token logo`} width={56} height={56} className="rounded-xl" data-testid="token-logo" />
+            <div>
+              <p className="m-0 font-medium">{BRAND.tokenName}</p>
+              <p className="small m-0">{BRAND.symbol}</p>
+            </div>
+          </div>
           <p className="card-k m-0">Contract address</p>
           <CaBox testid="token-ca" />
           <p className="small m-0">
