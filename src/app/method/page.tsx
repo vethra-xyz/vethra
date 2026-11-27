@@ -86,8 +86,8 @@ export default function MethodPage() {
         <p>A card with no warning means these checks found nothing. It does not mean the transfer is risk free, and it is not advice.</p>
         <h2>6. Signing routes</h2>
         <p>
-          <strong>Direct</strong> <Tag kind="proto" />: your wallet sends the token&apos;s own transfer (or plain ETH). <strong>Signed intent</strong> <Tag kind="proto" /> on the test chain, waiting for deployment on{" "}
-          {CHAIN.name}: you sign an EIP-712 intent (token, recipient, amount, nonce, deadline at most 7 days, and the hash of your request words) and VethraIntentSender runs <code>transferFrom</code> from you to the recipient
+          <strong>Direct</strong> <Tag kind="proto" />: your wallet sends the token&apos;s own transfer (or plain ETH). <strong>Signed intent</strong> <Tag kind="proto" /> on{" "}
+          {CHAIN.name} (VethraIntentSender is live): you sign an EIP-712 intent (token, recipient, amount, nonce, deadline at most 7 days, and the hash of your request words) and VethraIntentSender runs <code>transferFrom</code> from you to the recipient
           only when the call matches the signature, under your own daily cap per token, optional allowlist and pause. It never holds tokens, has no admin, no fee and no upgrade. Fee-on-transfer tokens are refused. The desk checks every contract rule before it asks for an approval, and then approves exactly the amount; an approval of an intent you never send stays until you spend or revoke it in your wallet. Details in{" "}
           <Link className="underline" href="/limits">
             limits
