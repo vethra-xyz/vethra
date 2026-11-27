@@ -3,7 +3,7 @@
 // and every explorer link derive from it. Anything that is not a 0x + 40 hex address is treated as "not launched yet".
 
 /** Contract address of $VETHRA on Robinhood Chain. "TBA" until the token exists. */
-const CA: string = "TBA";
+const CA: string = "0x2f7f6b05c785856836e84d15db2657e6a986731b";
 
 /**
  * True once the domain points at this deployment. While false, the production *.vercel.app host is served as is (kept
